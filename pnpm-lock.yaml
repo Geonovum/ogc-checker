@@ -189,8 +189,8 @@ importers:
   .:
     dependencies:
       '@geonovum/standards-checker':
-        specifier: ^1.5.1
-        version: 1.5.1(@babel/runtime@8.1.5)(@codemirror/autocomplete@6.20.4)(@codemirror/language@6.13.1)(@codemirror/search@6.7.3)(@codemirror/state@6.7.6)(@codemirror/theme-one-dark@6.1.3)(@codemirror/view@6.44.2)(codemirror@6.0.2)(esbuild@0.28.2)(eslint@10.16.0)(immer@9.0.21)(react-dom@19.3.1(react@19.3.1))(react-router-dom@7.18.7(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)(typescript@6.0.3)(vite@8.4.2(esbuild@0.28.2)(yaml@2.9.1))(vitest@5.1.2(vite@8.4.2(esbuild@0.28.2)(yaml@2.9.1)))
+        specifier: ^1.5.2
+        version: 1.5.2(@babel/runtime@8.1.5)(@codemirror/autocomplete@6.20.4)(@codemirror/language@6.13.1)(@codemirror/search@6.7.3)(@codemirror/state@6.7.6)(@codemirror/theme-one-dark@6.1.3)(@codemirror/view@6.44.2)(codemirror@6.0.2)(esbuild@0.28.2)(eslint@10.16.0)(immer@9.0.21)(react-dom@19.3.1(react@19.3.1))(react-router-dom@7.18.7(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)(typescript@6.0.3)(vite@8.4.2(esbuild@0.28.2)(yaml@2.9.1))(vitest@5.1.2(vite@8.4.2(esbuild@0.28.2)(yaml@2.9.1)))
       luxon:
         specifier: ^3.7.2
         version: 3.7.2
@@ -616,8 +616,8 @@ packages:
     resolution: {integrity: sha512-IkO+/KEUvwbVpiURZg+P7zF74z5Jxe0UgJxVni+RtoHQ6IZieXaO02kmadomap/q+l6bc/jdPGGqTjhuZnuz1Q==}
     engines: {node: ^20.19.0 || ^22.13.0 || >=24}
 
-  '@geonovum/standards-checker@1.5.1':
-    resolution: {integrity: sha512-zwxikdRTc8JQc/QM+eaE4U4Ac5nQnX7iiNcD3iz/kTB7Q9BIIi3zpkORim+YpnzP7Y6Xo+RdMV1Q3WOYATXDkw==}
+  '@geonovum/standards-checker@1.5.2':
+    resolution: {integrity: sha512-VF/Sq2+pBJvVBQ6IKYFgKEtHqDqZYX5ikm2iWEu/txyo5JP4kOL2aq+vabhdGq86f9BUtM9ebhd12latZUI2WQ==}
     engines: {node: ^22.18 || >=24.0}
     hasBin: true
     peerDependencies:
@@ -2725,7 +2725,7 @@ snapshots:
       '@eslint/core': 1.2.1
       levn: 0.4.1
 
-  '@geonovum/standards-checker@1.5.1(@babel/runtime@8.1.5)(@codemirror/autocomplete@6.20.4)(@codemirror/language@6.13.1)(@codemirror/search@6.7.3)(@codemirror/state@6.7.6)(@codemirror/theme-one-dark@6.1.3)(@codemirror/view@6.44.2)(codemirror@6.0.2)(esbuild@0.28.2)(eslint@10.16.0)(immer@9.0.21)(react-dom@19.3.1(react@19.3.1))(react-router-dom@7.18.7(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)(typescript@6.0.3)(vite@8.4.2(esbuild@0.28.2)(yaml@2.9.1))(vitest@5.1.2(vite@8.4.2(esbuild@0.28.2)(yaml@2.9.1)))':
+  '@geonovum/standards-checker@1.5.2(@babel/runtime@8.1.5)(@codemirror/autocomplete@6.20.4)(@codemirror/language@6.13.1)(@codemirror/search@6.7.3)(@codemirror/state@6.7.6)(@codemirror/theme-one-dark@6.1.3)(@codemirror/view@6.44.2)(codemirror@6.0.2)(esbuild@0.28.2)(eslint@10.16.0)(immer@9.0.21)(react-dom@19.3.1(react@19.3.1))(react-router-dom@7.18.7(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)(typescript@6.0.3)(vite@8.4.2(esbuild@0.28.2)(yaml@2.9.1))(vitest@5.1.2(vite@8.4.2(esbuild@0.28.2)(yaml@2.9.1)))':
     dependencies:
       '@codemirror/lang-json': 6.0.2
       '@codemirror/lang-yaml': 6.1.3
