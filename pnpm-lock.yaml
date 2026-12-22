@@ -195,8 +195,8 @@ importers:
         specifier: ^3.7.2
         version: 3.7.2
       ramda:
-        specifier: ^0.32.0
-        version: 0.32.0
+        specifier: ^0.33.0
+        version: 0.33.0
       react:
         specifier: ^19.2.8
         version: 19.3.1
@@ -1782,6 +1782,9 @@ packages:
 
   ramda@0.32.0:
     resolution: {integrity: sha512-GQWAHhxhxWBWA8oIBr1XahFVjQ9Fic6MK9ikijfd4TZHfE2+urfk+irVlR5VOn48uwMgM+loRRBJd6Yjsbc0zQ==}
+
+  ramda@0.33.0:
+    resolution: {integrity: sha512-WultcBY4h+p2kYkFL7Ls6aWvJQHbS7jgU7bAqoVZcw0wkt3UaYsnBTJGu4HCAi38h0Qn9g3zP3kor3YnqazanA==}
 
   react-dom@19.3.1:
     resolution: {integrity: sha512-Y0bARz53lhEC1NMCASs0/j+faB/zqt3R8hpvg1e8+61ZVJ4UL0UdC4cBbXfZMcIuhrfgeILTLe+ZeBCavQPtKQ==}
@@ -3813,6 +3816,8 @@ snapshots:
   quansync@1.0.0: {}
 
   ramda@0.32.0: {}
+
+  ramda@0.33.0: {}
 
   react-dom@19.3.1(react@19.3.1):
     dependencies:
